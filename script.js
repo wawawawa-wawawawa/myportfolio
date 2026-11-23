@@ -1,0 +1,1 @@
+document.addEventListener('click',e=>{const nav=document.querySelector('.site-nav');const toggle=document.querySelector('#nav-toggle');if(toggle&&toggle.checked&&nav&&!nav.contains(e.target)&&!e.target.closest('.menu-button'))toggle.checked=false;});
